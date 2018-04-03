@@ -6,6 +6,12 @@
 functional.scheduler.dispatch(new Time(functional.timestamp.after(1000L), functional.scheduler::log));
 ```
 
+__CLASS DIAGRAM__
+
+[[rebeccapurple.lambda.jpg]]
+
+## LAMBDA
+
 | LAMBDA                                                                          | DESCRIPTION                      |
 | ------------------------------------------------------------------------------- | -------------------------------- |
 | public interface Factory&lt;IN, OUT&gt; { OUT create(IN in) throws Throwable; } | factory                          |
