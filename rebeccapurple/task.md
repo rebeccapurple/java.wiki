@@ -4,10 +4,7 @@
 
 __CLASS DIAGRAM__
 
-![task class diagram](https://github.com/rebeccapurple/repository/blob/master/rebeccapurple/task.jpg)
-[[rebeccapurple/task.jpg]]
 [[task.jpg]]
-
 
 __PROPERTY__
 
@@ -45,7 +42,7 @@ __METHOD__
 
 작업의 상태는 UNKNWON, READY, IN PROGRESS, COMPLETED 로 하나의 흐름처럼 이어진다. 각 상태에서는 당연히 CANCELLED 상태로 이동할 수 있다.
 
-![task state chart diagram](task.state.chart.jpg)
+[[task.state.chart.jpg]]
 
 | STATE      | TYPE | VALUE            | DESCRIPTION                                                 |
 | ---------- | ---- | ---------------- | ----------------------------------------------------------- |
