@@ -67,5 +67,3 @@ __PROPERTY__
 __현재 이 클래스는 URI의 모든 기능을 제공하지 않는다. URI의 표준 스펙틀 잘 따르도록 업그레이드 해야 한다.__
 
 __rebeccapurple.Authority.to(): String 은 serializable 객체의 기반 메서드일 수 있어서, 아직은 정의되지 않았지만, SERIALIZABLE 을 정의하면 변할 수 있는 메서드다. 다만 메서드 이름은 변경되지 않을 것이다.__
-
-__
