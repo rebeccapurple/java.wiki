@@ -4,7 +4,10 @@
 
 __CLASS DIAGRAM__
 
-![task class diagram](task.jpg)
+![task class diagram](https://github.com/rebeccapurple/repository/blob/master/rebeccapurple/task.jpg)
+[[rebeccapurple/task.jpg]]
+[[task.jpg]]
+
 
 __PROPERTY__
 
