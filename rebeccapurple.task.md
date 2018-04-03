@@ -1,12 +1,10 @@
 # TASK
 
-사용자가 특정 모듈에 어떤 작업을 요청한 후에 작업의 진행 상태를 관리, 작업을 요청할 때 필요한 값을 보관하고 필요하면 그 값을 반환해주거나, 작업 진행 중에 취소를 가능하도록 하는 메서드의 원형을 정의한 인터페이스다. 순수하게 작업에 대한 결과를 관리하는 것이 필요하면 [REQUEST](request.md) 를 사용해야 한다. 이 인터페이스는 작업의 상태를 관리하기 위하여 설계되었고, [REQUEST](request.md) 인터페이스는 작업의 상태뿐이 아니라 작업의 결과물을 관리할 수 있도록 설계하였다.
-
-[REQUEST](request)
+사용자가 특정 모듈에 어떤 작업을 요청한 후에 작업의 진행 상태를 관리, 작업을 요청할 때 필요한 값을 보관하고 필요하면 그 값을 반환해주거나, 작업 진행 중에 취소를 가능하도록 하는 메서드의 원형을 정의한 인터페이스다. 순수하게 작업에 대한 결과를 관리하는 것이 필요하면 [REQUEST](rebeccapurple.request) 를 사용해야 한다. 이 인터페이스는 작업의 상태를 관리하기 위하여 설계되었고, [REQUEST](rebeccapurple.request) 인터페이스는 작업의 상태뿐이 아니라 작업의 결과물을 관리할 수 있도록 설계하였다.
 
 __CLASS DIAGRAM__
 
-[[task.jpg]]
+[[rebeccapurple.task.jpg]]
 
 __PROPERTY__
 
@@ -44,7 +42,7 @@ __METHOD__
 
 작업의 상태는 UNKNWON, READY, IN PROGRESS, COMPLETED 로 하나의 흐름처럼 이어진다. 각 상태에서는 당연히 CANCELLED 상태로 이동할 수 있다.
 
-[[task.state.chart.jpg]]
+[[rebeccapurple.task.state.chart.jpg]]
 
 | STATE      | TYPE | VALUE            | DESCRIPTION                                                 |
 | ---------- | ---- | ---------------- | ----------------------------------------------------------- |
@@ -62,4 +60,4 @@ __rebeccapurple.Task.ttl(): Long - 과연 이 메서드가 rebeccapurple.Task �
 
 __rebeccapurple.Task.exception(): Throwable - 과연 이 메서드가 rebeccapurple.Task 인터페이스 안에 정의할 필요가 있나?__
 
-작업의 결과물을 관리하기 위한 객체는 [REQUEST](request.md) 이것을 사용하라고 하였는데, exception 역시 작업의 결과물이다. 이런 관점에서 보면, 이 메서드는 [REQUEST](request.md) 안에 정의하는 것이 맞지만, exception 을 상태 값으로 보면 이 메서드는 여기에 잘 정의한 것이다.
+작업의 결과물을 관리하기 위한 객체는 [REQUEST](rebeccapurple.request) 이것을 사용하라고 하였는데, exception 역시 작업의 결과물이다. 이런 관점에서 보면, 이 메서드는 [REQUEST](rebeccapurple.request) 안에 정의하는 것이 맞지만, exception 을 상태 값으로 보면 이 메서드는 여기에 잘 정의한 것이다.
