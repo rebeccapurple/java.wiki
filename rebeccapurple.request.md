@@ -10,7 +10,7 @@ __EXTENDS__
 
 __CLASS DIAGRAM__
 
-[[regeccapurple.task.jpg]]
+[[rebeccapurple.task.jpg]]
 
 __PROPERTY__
 
