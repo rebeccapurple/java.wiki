@@ -4,7 +4,7 @@
 
 __CLASS DIAGRAM__
 
-[[rebeccapurple.scheduler.task.jpg]]
+[[rebeccapurple.scheduler.loop.jpg]]
 
 __PROPERTY__
 
