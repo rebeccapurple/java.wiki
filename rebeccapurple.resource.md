@@ -43,3 +43,7 @@ __ASYNCHRONOUSLY SYNCHRONIZE RESOURCE__
 ```
 functional.resource.sync(resource, (success, failure) -> { ...});
 ```
+
+## TODO
+
+리소스 객체도 현재 사용되지 않고, 지금에서 다시 보니 살짝 마음에 들지 않는다. ㅎㅎ 리팩터링의 대상이다.

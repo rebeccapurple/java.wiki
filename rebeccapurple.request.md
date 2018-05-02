@@ -39,3 +39,7 @@ __GENERIC__
 ## SEE
 
 - [[REBECCAPURPLE] TASK](rebeccapurple.task)
+
+## TODO
+
+이것도 리팩토링의 대상이지만, 조금 더 고민해서 컨셉을 잡자. 사실 현재까지의 구현이 너무 상속을 많이 사용해서 조금 복잡해 보인다. SIMPLE IS BEST!

@@ -1,6 +1,6 @@
 # [REBECCAPURPLE] AUTHORITY
 
-이 클래스는 호스트와 포트 그리고 사용자를 통하여 호스트에 접근할 수 있는 위치와 접근 허용 사용자를 속성으로 가지고 있다. 파일 시스템의 경우 호스트가 존재하지 않음으로 이 클래스의 모든 속성이 NULL 일 수 있다.
+이 클래스는 호스트와 포트 그리고 사용자의 정보를 내부 변수로 가지고 있다. 이 정보와 스키마를 통하여 특정 호스트에 접근할 수 있는 계정과 위치를 IDENTIFIER 객체에 제공하게 된다. 파일 시스템의 경우 호스트가 자기 자신임으로 AUTHORITY 정보가 NULL 일 수 있다.
 
 __CLASS DIAGRAM__
 
@@ -18,13 +18,15 @@ __PROPERTY__
 
 ## CONSTRUCTOR
 
-| METHOD                                               | VISIBILITY | ABSTRACT  | DESCRIPTION         |
-| ---------------------------------------------------- | ---------- | --------- | ------------------- |
-| Authority()                                          | public     | -         | default constructor |
-| Authority(host: String)                              | public     | -         | -                   |
-| Authority(host: String, user: String)                | public     | -         | -                   |
-| Authority(host: String, port: Integer)               | public     | -         | -                   |
-| Authority(host: String, port: Integer, user: String) | public     | -         | -                   |
+| METHOD                                               | VISIBILITY | ABSTRACT  | DESCRIPTION                   |
+| ---------------------------------------------------- | ---------- | --------- | ----------------------------- |
+| Authority()                                          | public     | -         | default constructor           |
+| Authority(host: String)                              | public     | -         | specified only host           |
+| Authority(host: String, user: String)                | public     | -         | specified host and user       |
+| Authority(host: String, port: Integer)               | public     | -         | specified host and port       |
+| Authority(host: String, port: Integer, user: String) | public     | -         | specified host, port and user |
+
+> PORT 의 경우 스키마와 스키마 정보를 통하여 디폴트 포트를 가질 수 있다. 예를 들어 HTTP 의 경우 PORT 가 널이면, 실제 접속 포트는 80이며, HTTPS 의 경우 PORT 가 널이면, 443 이다. 이 부분에 대하여 IDENTIFIER 객체에서 포트 정보를 요청하면, 실제 포트 정보를 주는 메서드를 기술하자.
 
 ## METHOD
 
